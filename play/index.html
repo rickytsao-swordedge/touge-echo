@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ASTRA6.3 Arcade · 8 browser games</title>
+<meta name="description" content="Play eight games on your phone in English, Chinese or Japanese. See how each one was built.">
+<link rel="canonical" href="https://rickytsao-swordedge.github.io/touge-echo/play/">
+<meta name="theme-color" content="#0b1017">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23d2ff49'/%3E%3Cpath d='M13 9l18 11-18 11z'/%3E%3C/svg%3E">
+<meta name="twitter:card" content="player">
+<meta name="twitter:site" content="@rickycjf">
+<meta name="twitter:creator" content="@rickycjf">
+<meta name="twitter:title" content="One last stone. 4.6 cm to beat.">
+<meta name="twitter:description" content="Try the curling challenge or pick one of 8 games. 中文 · English · 日本語">
+<meta name="twitter:image" content="https://rickytsao-swordedge.github.io/touge-echo/play/cover.jpg">
+<meta name="twitter:image:alt" content="Eight games from the ASTRA6.3 arcade, including curling, racing and bowling.">
+<meta name="twitter:player" content="https://rickytsao-swordedge.github.io/touge-echo/play/?embed=1">
+<meta name="twitter:player:width" content="720">
+<meta name="twitter:player:height" content="720">
+<meta property="og:title" content="ASTRA6.3 Arcade · 8 games to play on your phone">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rickytsao-swordedge.github.io/touge-echo/play/">
+<meta property="og:image" content="https://rickytsao-swordedge.github.io/touge-echo/play/cover.jpg">
+<meta property="og:description" content="Can you win with one throw? Play in English, Chinese or Japanese.">
+<style>
+:root{color-scheme:dark;--ink:#0b1017;--lime:#d2ff49;--muted:#b2bfce;--tile:#161e29;--ease:cubic-bezier(.32,.72,0,1);font:16px/1.5 Manrope,system-ui,sans-serif;background:var(--ink);color:#f9fafb}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{padding:env(safe-area-inset-top) max(16px,env(safe-area-inset-right),env(safe-area-inset-left)) env(safe-area-inset-bottom)}
+a,button,select{color:inherit;cursor:pointer;text-decoration:none;font:inherit;touch-action:manipulation}
+button,select{background:transparent;border:none;padding:0}a,button,select,summary{transition:background .4s var(--ease),transform .4s var(--ease),color .4s var(--ease)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+a:active,button:active{transform:scale(.98)}[hidden]{display:none!important}
+header,main,footer{max-width:1088px;margin:auto}header,footer,.row,#bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{padding:24px 0}header strong{letter-spacing:-.04em;font-size:20px;line-height:28px;white-space:nowrap}header b{color:var(--lime)}
+nav{display:flex;gap:4px;background:var(--tile);padding:4px;border-radius:32px}nav button{padding:8px 12px;border-radius:24px;font-size:14px;line-height:20px;font-weight:600}nav button[aria-pressed=true]{background:#fff;color:var(--ink)}
+#hero{display:grid;grid-template-columns:45% 55%;border-radius:24px;overflow:hidden;background:var(--tile)}
+#pitch{padding:40px;align-self:center}
+small,.num{font-size:12px;line-height:16px;color:var(--lime);font-weight:700;letter-spacing:.08em}
+h1{font-size:48px;line-height:1;letter-spacing:-.045em;margin:16px 0;text-wrap:balance}
+h1 span{display:block;color:var(--lime);white-space:nowrap}
+p{color:var(--muted);text-wrap:pretty}
+.primary{display:inline-flex;align-items:center;gap:12px;padding:12px 24px;background:var(--lime);border-radius:32px;color:var(--ink);font-weight:700;margin-top:24px}
+.triangle{display:inline-block;width:0;height:0;border:6px solid transparent;border-left:10px solid currentColor;border-right:0}
+#scene{position:relative;display:block;min-height:272px;overflow:hidden}#scene img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+.row{margin:32px 0 16px}h2{font-size:24px;line-height:32px;letter-spacing:-.02em}.row p{font-size:14px;line-height:20px;text-align:right}
+#games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px;align-items:start}
+article{min-width:0}article>a{display:block}figure{position:relative;background:var(--tile);margin:0 0 12px;overflow:hidden;border-radius:16px;aspect-ratio:16/9}
+figure img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+figure span{position:absolute;right:8px;bottom:8px;background:var(--ink);color:var(--lime);border-radius:50%;width:32px;height:32px;display:grid;place-items:center}
+h3{font-size:18px;line-height:28px;letter-spacing:-.02em}article p,summary,ol,footer{font-size:14px;line-height:20px}
+article p{margin:4px 0;min-height:40px}summary{display:flex;align-items:center;cursor:pointer;list-style:none;gap:8px;color:var(--lime);font-weight:600;min-height:44px}
+summary::-webkit-details-marker{display:none}summary:before{content:'+'}details[open] summary:before{content:'−'}ol{margin:0;padding-left:20px;color:var(--muted)}
+li{margin:0 0 8px}li::marker{color:var(--lime)}
+#tip{margin:32px 0 0;padding:24px;background:var(--tile);border-radius:16px}footer{padding:24px 0 40px;color:var(--muted)}
+#player{position:fixed;inset:0;background:#080e14;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top);z-index:3}
+#bar{padding:0 max(12px,env(safe-area-inset-left));font-weight:600;font-size:14px;line-height:20px}#bar a,#bar button{color:var(--lime);padding:8px 0;white-space:nowrap}#bar strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+iframe{border:0;width:100%;flex:1;min-height:0;background:#0a101a}#loading{position:absolute;inset:45% 0 auto;text-align:center;pointer-events:none}
+#skip{position:absolute;left:-9999px}#skip:focus{top:8px;left:8px;background:var(--ink)}
+@media(hover:hover){article a:hover img{transform:scale(1.06)}article a:hover,summary:hover,footer a:hover{color:white}.primary:hover{background:#edffae}nav button:hover{background:#303a49}}
+@media(max-width:920px){#games{grid-template-columns:repeat(2,minmax(0,1fr))}#pitch{padding:24px}h1{font-size:36px;line-height:40px}#hero{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+ header{padding:16px 0}header strong{font-size:16px;line-height:24px}nav button{padding:8px;font-size:12px;line-height:16px}
+ #hero{display:flex;flex-direction:column;border-radius:16px}#pitch{width:100%;padding:16px}
+ #scene{order:-1;min-height:0;height:clamp(120px,40vw,200px)}
+ h1{margin:8px 0;font-size:30px;line-height:36px}h1 span{display:inline}
+ p{font-size:14px;line-height:20px}.primary{margin-top:16px;width:100%;justify-content:center}
+ .row{margin:24px 0 12px}.row p{font-size:12px;line-height:16px;max-width:50%}h2{font-size:20px;line-height:28px}
+ #games{gap:16px 12px}h3{font-size:16px;line-height:24px}figure{margin-bottom:8px;border-radius:12px}
+ article p{font-size:12px;line-height:16px;min-height:32px}details[open]{grid-column:1/-1}#tip{padding:16px}
+}
+@media(max-width:350px){header b{display:none}#bar{font-size:12px}nav button{padding:8px}}
+@media(max-height:520px){header{padding:8px 0}#scene{display:none}#hero{display:block}#pitch{padding:16px}.primary{margin-top:12px}h1{font-size:24px;line-height:32px;margin:4px 0}h1 span{display:inline}#pitch p{font-size:14px;line-height:20px}}
+@media(prefers-reduced-motion:no-preference){main{animation:show .8s var(--ease)}@keyframes show{from{opacity:.3;transform:translateY(16px)}to{opacity:1;transform:none}}}
+</style></head>
+<body>
+<a id="skip" href="#games">Skip to games</a>
+<header><strong>ASTRA6.3 <b>ARCADE</b></strong><nav aria-label="Language"><button lang="zh">中文</button><button lang="en">English</button><button lang="ja">日本語</button></nav></header>
+<main>
+<section id="hero"><div id="pitch"><small>AURORA CURLING　 /　 01</small>
+<h1></h1><p></p><a class="primary" href="curling/?challenge=last" data-game="curling"></a></div>
+<a id="scene" href="curling/?challenge=last" data-game="curling"><img src="art/curling.webp" alt="Aurora Curling"></a></section>
+<div class="row"><h2></h2><p></p></div><section id="games"></section>
+<section id="tip"><p></p></section>
+</main>
+<footer><a href="https://x.com/rickycjf">@rickycjf</a><a href="https://github.com/rickytsao-swordedge/touge-echo">GitHub ↗</a></footer>
+<div id="player" hidden><div id="bar"><button></button><strong></strong><a target="_blank" rel="noopener"></a></div><p id="loading" role="status"></p></div>
+<noscript>Enable JavaScript to play. 请启用 JavaScript。JavaScript を有効にしてください。</noscript>
+<script>
+const games=[["curling",["极光冰壶","拖动瞄准，上滑投壶，长按擦冰。","每秒分 240 步计算滑行与碰撞。","擦冰时减小阻力和弯曲幅度，让壶滑得更远、更直。","重放前七投，第六投擦冰两秒，把最后一投交给你。"],["Aurora Curling","Drag to aim. Swipe up to throw. Hold to sweep.","Simulate motion and collisions 240 times a second.","Reduce drag and curl while sweeping so the stone runs longer and straighter.","Replay seven throws, including a two second sweep on throw six. Leave the last stone to the player."],["極光カーリング","ドラッグで狙い、上スワイプで投げ、長押しで掃く。","滑りと衝突を毎秒240回計算。","掃く間は摩擦と曲がりを減らし、遠くまでまっすぐ滑らせる。","第6投の2秒間のスイープも含めて7投を再現し、最後の1投をプレイヤーに託す。"]],["bowling",["霓虹保龄球","把旋转拉到左边，试试后半程拐弯。","每秒分 300 步计算球与瓶、瓶与瓶的碰撞。","用上滑距离控制球速，让旋转在球道后段改变球路。","单独处理第十格加投规则，再回放倒瓶过程。"],["Neon Bowl","Move spin left and watch the late hook.","Step through ball and pin collisions 300 times a second.","Map swipe distance to speed and spin to a late hook.","Handle bonus rolls in frame ten, then replay the pinfall."],["ネオンボウル","回転を左に振って、奥で曲がる球を試そう。","ボールとピン、ピン同士の衝突を毎秒300回計算。","スワイプ距離で球速を変え、回転でレーン後半にフックをかける。","第10フレームの追加投球に対応し、ピンが倒れる瞬間を再生。"]],["billiards",["巅峰台球","拖动瞄准，观察碰撞后两颗球的去向。","用 Three.js 搭球桌、库边和袋口。","算出第一次碰撞，再分别画出母球与目标球的路线。","把预测路线接入推荐出杆，加上八球、九球和斯诺克规则。"],["Apex Pool","Aim and follow both paths after contact.","Build the table, cushions and pockets in Three.js.","Find first contact, then draw the paths of both the cue ball and the object ball.","Use predicted paths for shot suggestions. Apply separate rules for eight ball, nine ball and snooker."],["エイペックスプール","狙いを定めて、衝突後の2本の軌道を見よう。","Three.jsで台とクッションとポケットを作る。","最初の衝突点を求め、手球と的球の進路を別々に描く。","予測からショットを提案し、エイト、ナイン、スヌーカーのルールを実装。"]],["tennis",["王牌巡回赛","横拖球员跑位，顺势上滑挥拍。","给四个球场分别设置反弹高度和球速衰减。","横向拖动控制跑位，斜滑决定方向，滑动速度决定力度。","让球员自动补位，再测试双指同时跑位和回球。"],["Ace Tour","Drag the player sideways, then swipe up to swing.","Give four courts different bounce heights and speed loss.","Use a horizontal drag for footwork. Read swipe angle for aim and speed for power.","Add automatic coverage and test moving and hitting with separate fingers."],["エースツアー","選手を横に動かし、そのまま上スワイプでスイング。","4会場ごとにバウンドの高さと減速率を変える。","横ドラッグで移動。スワイプの角度で方向、速さで威力を決める。","自動カバーを加え、移動と返球を2本の指で同時に試す。"]],["clay",["飞碟神射手","试试双向飞碟，按顺序点中两个目标。","为单向和双向飞碟分别编排射位和出靶顺序。","让双向模式在叫靶后随机延迟最多 3 秒，再判定双靶先后。","用 25 靶练习校准节奏，加上资格赛、决赛和同分加赛。"],["Clay Strike","Try skeet. Hit both clays in order.","Define the station sequence for trap and skeet.","Delay skeet launches by up to three seconds and check which clay breaks first on doubles.","Tune pacing across 25 practice targets, then add qualifying, finals and shoot-offs."],["クレー射撃","スキートで2枚を順番に狙おう。","トラップとスキートの射台と放出順を決める。","スキートでは最大3秒の遅延を入れ、ダブルの命中順を判定。","25枚の練習でテンポを調整し、予選と決勝、同点決戦を追加。"]],["echo",["山道回声","第一单送面包，限时 74 秒。","用程序生成六条山路，设定六款车的操控差异。","调出雨夜抓地力和手刹漂移的差别。","用两车间距触发电台对白，把最佳轨迹存成幽灵车。"],["Touge Echo","Deliver bread down the mountain in 74 seconds.","Generate six mountain roads and tune six cars.","Adjust grip for wet roads and handbrake slides.","Trigger radio dialogue from the gap between cars. Save the best run as a ghost."],["峠のこだま","74秒で山を下り、パンを届けよう。","6本の峠道を生成し、6台の走りを調整。","雨の路面のグリップやサイドブレーキの滑りを調整。","車間距離で無線の会話を切り替え、ベスト走行をゴーストにする。"]],["echeng",["麻匪 · 鹅城","横屏玩。第三关点亮南北街的两盏灯。","用 Three.js 搭一条雨后长街。","换光线和任务，让同一条街承载劫饷、传灯、护送等六关。","用任务进度选择队友的鸟哨回应，字幕随节奏出现。"],["Outlaws of Goose Town","Turn sideways. Find both lamps in act three.","Build one rain soaked street in Three.js.","Change light and objectives to turn it into six missions, including lighting lamps and escorting a cart.","Use mission progress to select a whistle reply and time its subtitles."],["麻匪・鵝城","横画面がおすすめ。第3幕で2つの灯をともそう。","Three.jsで雨上がりの街路を作る。","光と目的を変え、灯をともす任務や荷車の護衛など全6幕を作る。","進捗に合わせて仲間の鳥笛の返事を選び、字幕のタイミングを合わせる。"]],["wuxia",["水浒争雄","从 108 将里挑出阮氏三兄弟，试试跨路联动。","以梁山座次为编号，给 108 将逐一写技能。","从 12 处战场抽取 3 处，把地形加成计入战力。","让电脑只用可见信息选招，在五回合里验证跨路联动。"],["Liangshan","Try the three Ruan brothers in separate lanes.","Give each of the 108 heroes a skill keyed to their rank in Water Margin.","Draw three of twelve battlefields and apply terrain bonuses.","Let the AI evaluate legal moves without seeing hidden cards. Test combos across five rounds."],["水滸争雄","百八人の中から阮氏三兄弟を別々の戦場に出そう。","梁山泊の席次を使い、108人にそれぞれの技を設定。","12の戦場から3つ選び、地形の効果を戦力に反映。","伏せ札を見ずにAIが手を選び、5回戦で連携を検証。"]]]
+const $=s=>document.querySelector(s)
+const codes=['zh','en','ja'],key='astra63.lang',params=new URLSearchParams(location.search)
+const strings=[
+ ['最后一投，','只差 4.6 厘米','蓝壶距圆心只有 4.6 厘米。你执红壶，能把它撞出去吗？','挑战最后一壶','全部 8 款','免安装 · 点图开玩','制作步骤','手机可直接玩。部分游戏需要 WebGL 2。若画面空白，请用 Safari 或 Chrome 打开，横屏玩《鹅城》视野更宽。','← 合集','单独打开 ↗','正在加载','跳至游戏'],
+ ['One stone. ','4.6 cm to beat.','Blue sits just 4.6 cm from the center. Can you knock it out with your last red stone?','Play the last stone','All 8 games','Tap to play · No install','How I built it','Play on your phone. Some games need WebGL 2. If the screen stays blank, open in Safari or Chrome. Turn sideways for a wider view of Goose Town.','← Arcade','Open ↗','Loading','Skip to games'],
+ ['最後の一投。','中心まで4.6 cm','青のストーンは中心からわずか4.6 cm。最後の赤で弾き出せる？','最後の一投に挑戦','全8作品','タップで開始・インストール不要','制作手順','スマホで遊べます。WebGL 2が必要なゲームもあります。画面が出ない場合はSafariやChromeで開いてください。鵝城は横向きがおすすめです。','← 一覧','別画面 ↗','読み込み中','ゲームへ']]
+function saved(){try{return localStorage.getItem(key)}catch{}}
+let lang=[params.get('lang'),saved(),navigator.language.split('-')[0],'en'].find(c=>codes.includes(c))
+let copy,idx,trigger
+const path=id=>id==='echo'?'../':id+'/'
+function render(){
+ idx=codes.indexOf(lang);copy=strings[idx]
+ document.documentElement.lang=lang==='zh'?'zh-CN':lang
+ for(const b of document.querySelectorAll('nav button')){
+   b.setAttribute('aria-pressed',b.lang===lang)
+   b.onclick=()=>{lang=b.lang;try{localStorage.setItem(key,lang)}catch{};render()}
+ }
+ $('h1').innerHTML=copy[0]+'<span>'+copy[1]+'</span>'
+ $('#pitch p').textContent=copy[2]
+ $('.primary').innerHTML='<i class="triangle"></i>'+copy[3]
+ $('#scene').setAttribute('aria-label',copy[3])
+ for(const a of document.querySelectorAll('#hero a'))a.href='curling/?challenge=last&lang='+lang
+ $('h2').textContent=copy[4];$('.row p').textContent=copy[5]
+ $('#tip p').textContent=copy[7];$('#skip').textContent=copy[11]
+ $('#games').innerHTML=games.map(([id,...versions])=>{
+   const [name,hint,...steps]=versions[idx]
+   return '<article><a data-game="'+id+'" href="'+path(id)+'?lang='+lang+'"><figure><img alt="" src="art/'+id+'.webp"><span><i class="triangle"></i></span></figure><h3>'+name+'</h3><p>'+hint+'</p></a><details><summary>'+copy[6]+'</summary><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol></details></article>'
+ }).join('')
+}
+render()
+const player=$('#player')
+function closeGame(){
+ player.querySelector('iframe')?.remove()
+ player.hidden=true;document.body.style.overflow=''
+ const stored=saved()
+ if(codes.includes(stored)&&stored!==lang){lang=stored;render()}
+ trigger?.focus({preventScroll:true})
+}
+document.addEventListener('click',event=>{
+ const a=event.target.closest('a[data-game]')
+ if(!a||event.metaKey||event.ctrlKey||event.shiftKey)return
+ event.preventDefault();trigger=a
+ const id=a.dataset.game,name=games.find(g=>g[0]===id)[idx+1][0]
+ const f=document.createElement('iframe')
+ f.title=name;f.allow='fullscreen; autoplay; gamepad';f.src=a.href
+ $('#bar button').textContent=copy[8];$('#bar a').textContent=copy[9]
+ $('#bar a').href=a.href;$('#bar strong').textContent=name
+ $('#loading').textContent=copy[10]+'…';$('#loading').hidden=false
+ player.hidden=false;document.body.style.overflow='hidden'
+ try{history.pushState({game:id},'','#'+id)}catch{}
+ f.onload=()=>{$('#loading').hidden=true;f.focus()}
+ player.append(f)
+})
+$('#bar button').onclick=()=>{if(history.state?.game)history.back();closeGame()}
+addEventListener('popstate',()=>{if(!player.hidden)closeGame()})
+</script></body></html>
